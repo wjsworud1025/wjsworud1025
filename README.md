@@ -16,32 +16,25 @@ ChatGPT와 Codex의 도움을 받아 필요한 기능을 정리하고 구현합�
 
 ---
 
-### 🪴 책상 위 프로젝트
+### 책상 위 프로젝트
 
-**[Astara DB Studio ↗](https://github.com/wjsworud1025/myslq_study_tool)**  
-MySQL을 공부하며 시작한 한국어 SQL 학습 도구입니다.
+| 프로젝트 | 풀어본 문제 | 결과 확인 |
+|---|---|---|
+| [2-3 Astara DB Studio](https://github.com/wjsworud1025/myslq_study_tool) | SQL을 배우며 자주 찾던 명령어 설명을 편집기 안에 넣었습니다. 선택한 데이터 한 행을 안전하게 수정하는 방법도 점검했습니다. | [두 가지 SQL 모드에서 행 수정 재검수](https://github.com/wjsworud1025/myslq_study_tool/blob/main/docs/RELEASE_FIXES_0.5.2.md) |
+| [3-4 Slack 회의실 예약 시스템](https://github.com/wjsworud1025/meeting-room-booking) | Slack에서 시작한 예약을 PostgreSQL에 저장하고, 방과 참여자의 일정이 겹치면 예약을 거절하는 서비스입니다. | [예약 확정·충돌·롤백 검증](https://github.com/wjsworud1025/meeting-room-booking/blob/codex/slack-in-app/예약절차-단순화-패치결과.md) |
+| [2-4 현답의 DB 설계](https://github.com/wjsworud1025/Hyundap) | 7인 팀에서 DB와 저장 계층을 맡았습니다. 회사별 문서 접근 범위와 업로드 중 일부 단계가 실패했을 때의 게시 조건을 설계했습니다. | [팀 원본 PR](https://github.com/paul8004-lee/Hyundap/pull/285) · [수정 전후 검사](https://github.com/wjsworud1025/Hyundap/blob/develop/docs/verification/2026-11-02-db01-before-after/README.md) |
+| [4-2 Multimodal RAG](https://github.com/wjsworud1025/multimodal-rag) | 경제전망 PDF의 표와 그래프를 검색해 답변을 만들고, 범례 색상과 최고점 시기를 원본과 대조했습니다. | [범례 질문의 답변 비교](https://github.com/wjsworud1025/multimodal-rag/blob/main/docs/images/rag-before-after.png) |
 
-SQL 편집·실행에 용어 설명, AI 도움말, 실습 기능을 붙이고 있습니다. AI와 함께 구현하고 수업에서 사용하며 조금씩 고쳐 나가는 개인 프로젝트입니다.
+### 학습 경로
 
-<sub>프로젝트에서 접하고 있는 기술</sub>
+앞 숫자는 분야, 뒤 숫자는 그 분야에서 읽는 순서입니다. 단계명을 누르면 실습 코드와 결과를 볼 수 있습니다.
 
-`JavaScript / TypeScript` · `React` · `Electron` · `MySQL`
-
----
-
-### 📖 펼쳐 놓은 책
-
-| 지금 배우는 것 | 연습하는 내용 |
-|:---|:---|
-| Python | 기본 문법, 자료구조, 데이터 처리 |
-| SQL · MySQL | 조회 쿼리, 테이블 관계, 제약조건 |
-| 컴퓨터 기초 | Linux 명령어, 컴퓨터 구조, 운영체제 |
-| Git · GitHub | 변경 기록, 저장소 관리, 학습 내용 정리 |
-
-### ✏️ 남겨 둔 노트
-
-[**pythonstudy**](https://github.com/wjsworud1025/pythonstudy) — AI 서비스 개발 수업의 Python 실습  
-[**chatbot**](https://github.com/wjsworud1025/chatbot) — 챗봇 수업과 실험 기록
+| 분야 | 기초에서 응용까지 |
+|---|---|
+| 1. Python과 객체 설계 | [1-1 Python 기초](https://github.com/wjsworud1025/pythonstudy) → [1-2 클래스와 객체 설계](https://github.com/wjsworud1025/Class_Method) |
+| 2. SQL과 데이터베이스 | [2-1 JOIN·집계 기초](https://github.com/wjsworud1025/SQL_study) → [2-2 SQL 문제 풀이](https://github.com/wjsworud1025/programmers_test) → [2-3 Astara DB Studio](https://github.com/wjsworud1025/myslq_study_tool) → [2-4 현답의 DB 설계](https://github.com/wjsworud1025/Hyundap) |
+| 3. 네트워크와 백엔드 | [3-1 TCP 소켓](https://github.com/wjsworud1025/network_programming) → [3-2 FastAPI 요청·응답](https://github.com/wjsworud1025/AIservice-fastapi_basic) → [3-3 인증·저장을 갖춘 메모 앱](https://github.com/wjsworud1025/fastapi_memo) → [3-4 Slack 회의실 예약 시스템](https://github.com/wjsworud1025/meeting-room-booking) |
+| 4. 챗봇과 문서 검색 | [4-1 LangChain 챗봇 실습](https://github.com/wjsworud1025/chatbot) → [4-2 Multimodal RAG](https://github.com/wjsworud1025/multimodal-rag) |
 
 <br />
 
