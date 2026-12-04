@@ -3,12 +3,18 @@
 
   <h1>전재경</h1>
   <p><strong>Python과 SQL로 문서 검색 서비스와 업무 도구를 만듭니다.</strong></p>
-  <p><code>Python</code> · <code>SQL</code> · <code>컴퓨터 기초</code></p>
+  <p><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007F73?style=flat-square&amp;logo=fastapi&amp;logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-356882?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-41698B?style=flat-square&amp;logo=postgresql&amp;logoColor=white" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-385E53?style=flat-square&amp;logo=langchain&amp;logoColor=white" /></p>
 </div>
 
 마케팅과 콘텐츠 제작 일을 해왔고, 지금은 AI 서비스 개발 과정을 수강하고 있습니다. SQL 수업에서 명령어 뜻을 찾느라 자주 창을 오가던 경험은 직접 쓰는 편집기를 만드는 계기가 됐습니다. ChatGPT와 Codex를 활용해 기능을 구현하고, 실제로 써 보면서 예상과 다르게 동작한 부분을 기록하고 고칩니다.
 
 ## 대표 프로젝트
+
+![현답의 문서 검색, Slack 예약 달력, RAG 그래프, Astara SQL 편집기를 그린 프로젝트 일러스트](./assets/project-gallery.svg)
 
 | 프로젝트 | 누가 어떻게 쓰나요? | 구현하며 살펴본 문제 |
 |---|---|---|
@@ -22,6 +28,8 @@
 직원이 문서에 관해 질문하면 현답은 그 직원이 열람할 수 있는 자료를 찾아 답변의 근거로 사용합니다. 이 서비스를 만든 7인 팀에서 저는 **DB 설계와 저장 계층**을 맡았습니다.
 
 업로드를 한 번 눌러도 서버에는 여러 단계의 일이 생깁니다. 문서의 버전을 기록하고, 검색에 쓸 조각을 저장하고, 어느 버전을 공개할지 정해야 합니다. 그래서 저장된 조각 목록을 원래 저장하려던 목록과 대조한 뒤 게시 여부를 결정하도록 했습니다.
+
+![현답 팀 프로젝트의 서비스 구성도](https://raw.githubusercontent.com/wjsworud1025/Hyundap/develop/images/architecture.png)
 
 **게시에는 성공했는데 화면에는 실패로 뜨는 경우**도 있었습니다. 문서를 게시한 직후 DB 추가 조회가 실패하면 응답에 필요한 분류 정보가 빠졌습니다. 사용자가 보는 실패 메시지와 DB에 남은 문서의 상태가 서로 어긋나는 상황이었습니다.
 
