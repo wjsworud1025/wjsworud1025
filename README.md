@@ -2,28 +2,31 @@
   <img src="./assets/pixel-study-room.svg" width="100%" alt="밤의 작은 작업실에서 코딩을 배우는 사람. 창가의 새싹, 은은한 모니터 불빛과 별." />
 
   <h1>전재경</h1>
-  <p><strong>배우고, 만들어 보고, 조금씩 이해하는 중입니다.</strong></p>
+  <p><strong>Python과 SQL로 문서 검색 서비스와 업무 도구를 만듭니다.</strong></p>
   <p><code>Python</code> · <code>SQL</code> · <code>컴퓨터 기초</code></p>
 </div>
 
-<br />
+## 기업 문서 검색 서비스 ‘현답’에서 맡은 일
 
-### 작은 작업실에 오신 것을 환영합니다
+**문서 업로드가 중간에 실패하면, 그 문서를 검색 결과에 보여 줘도 될까요?**
 
-마케팅과 콘텐츠 제작 일을 해왔고, 지금은 AI 서비스 개발 수업을 들으며 Python과 SQL을 공부하고 있습니다. 배우면서 불편했던 점을 직접 쓸 수 있는 도구로 만들어 보는 데 관심이 있습니다.
+7인 팀에서 DB와 저장 계층을 맡았습니다. 문서를 저장할 때는 업로드 과정이 어디까지 끝나야 검색에 공개할 수 있는지 정했습니다. 문서를 읽을 때는 사용자가 속한 회사에 따라 접근할 수 있는 범위를 설계했습니다.
 
-ChatGPT와 Codex의 도움을 받아 필요한 기능을 정리하고 구현합니다. 직접 사용하며 오류를 고치고, 만들어진 코드가 어떻게 동작하는지도 함께 익히고 있습니다.
+제가 맡은 변경 사항은 [팀 저장소의 PR](https://github.com/paul8004-lee/Hyundap/pull/285)에서, 수정 전후에 무엇을 점검했는지는 [DB 검증 기록](https://github.com/wjsworud1025/Hyundap/blob/develop/docs/verification/2026-11-02-db01-before-after/README.md)에서 볼 수 있습니다.
 
----
-
-### 대표 프로젝트
+### 직접 만들고 점검한 프로젝트
 
 | 프로젝트 | 풀어본 문제 | 결과 확인 |
 |---|---|---|
-| [2-3 Astara DB Studio](https://github.com/wjsworud1025/myslq_study_tool) | SQL을 배우며 자주 찾던 명령어 설명을 편집기 안에 넣었습니다. 선택한 데이터 한 행을 안전하게 수정하는 방법도 점검했습니다. | [두 가지 SQL 모드에서 행 수정 재검수](https://github.com/wjsworud1025/myslq_study_tool/blob/main/docs/RELEASE_FIXES_0.5.2.md) |
-| [3-4 Slack 회의실 예약 시스템](https://github.com/wjsworud1025/meeting-room-booking) | Slack에서 시작한 예약을 PostgreSQL에 저장하고, 방과 참여자의 일정이 겹치면 예약을 거절하는 서비스입니다. | [예약 확정·충돌·롤백 검증](https://github.com/wjsworud1025/meeting-room-booking/blob/codex/slack-in-app/예약절차-단순화-패치결과.md) |
-| [2-4 현답의 DB 설계](https://github.com/wjsworud1025/Hyundap) | 7인 팀에서 DB와 저장 계층을 맡았습니다. 회사별 문서 접근 범위와 업로드 중 일부 단계가 실패했을 때의 게시 조건을 설계했습니다. | [팀 원본 PR](https://github.com/paul8004-lee/Hyundap/pull/285) · [수정 전후 검사](https://github.com/wjsworud1025/Hyundap/blob/develop/docs/verification/2026-11-02-db01-before-after/README.md) |
-| [4-2 Multimodal RAG](https://github.com/wjsworud1025/multimodal-rag) | 경제전망 PDF의 표와 그래프를 검색해 답변을 만들고, 범례 색상과 최고점 시기를 원본과 대조했습니다. | [범례 질문의 답변 비교](https://github.com/wjsworud1025/multimodal-rag/blob/main/docs/images/rag-before-after.png) |
+| [Slack 회의실 예약 시스템](https://github.com/wjsworud1025/meeting-room-booking) | Slack에서 시작한 예약을 PostgreSQL에 저장하고, 방과 참여자의 일정이 겹치면 예약을 거절하는 서비스입니다. | [예약 확정·충돌·롤백 검증](https://github.com/wjsworud1025/meeting-room-booking/blob/codex/slack-in-app/예약절차-단순화-패치결과.md) |
+| [Multimodal RAG](https://github.com/wjsworud1025/multimodal-rag) | 경제전망 PDF의 표와 그래프를 검색해 답변을 만들고, 범례 색상과 최고점 시기를 원본과 대조했습니다. | [범례 질문의 답변 비교](https://github.com/wjsworud1025/multimodal-rag/blob/main/docs/images/rag-before-after.png) |
+| [Astara DB Studio](https://github.com/wjsworud1025/myslq_study_tool) | SQL을 배우며 자주 찾던 명령어 설명을 편집기 안에 넣었습니다. 선택한 데이터 한 행을 안전하게 수정하는 방법도 점검했습니다. | [두 가지 SQL 모드에서 행 수정 재검수](https://github.com/wjsworud1025/myslq_study_tool/blob/main/docs/RELEASE_FIXES_0.5.2.md) |
+
+### 작업 방식
+
+마케팅과 콘텐츠 제작 일을 해왔고, 지금은 AI 서비스 개발 과정을 수강하고 있습니다. SQL을 배우다 명령어 설명을 자주 찾아보게 되자, Astara DB Studio 편집기 안에서 설명을 읽을 수 있게 만들었습니다. 이렇게 직접 겪은 불편에서 시작하는 도구에 관심이 있습니다.
+
+ChatGPT와 Codex를 활용해 기능을 정리하고 구현합니다. 만든 도구를 직접 사용하면서 예상과 다른 동작을 찾아 고치고, 그 과정에서 코드가 어떻게 작동하는지 익힙니다.
 
 ### 학습 경로
 
